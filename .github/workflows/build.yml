@@ -13,6 +13,11 @@ jobs:
           sudo apt update
           sudo apt install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
           pip install buildozer cython
+      - name: Preinstall Android SDK build-tools
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$ANDROID_HOME" "build-tools;37.0.0" || true
+      - name: Clean buildozer cache
+        run: rm -rf .buildozer
       - name: Build APK
         run: buildozer android debug
       - name: Upload APK
