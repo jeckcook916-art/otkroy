@@ -1,5 +1,5 @@
 # Shipit OS generated buildozer.spec
-# Edited: package.name fixed (must not start with a digit), entry point specified.
+# Edited: package.name fixed, stable build-tools pinned.
 
 [app]
 
@@ -46,6 +46,9 @@ android.ndk = 25b
 android.accept_sdk_license = True
 android.archs = arm64-v8a, armeabi-v7a
 android.logcat_filters = *:S python:D
+
+# Ключевое исправление: принудительно указать стабильную версию build-tools
+android.build_tools_version = 37.0.0
 
 #------------------------------------------------------------------------------
 # Buildozer settings
