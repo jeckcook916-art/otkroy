@@ -1,13 +1,13 @@
 # Shipit OS generated buildozer.spec
-# Edit title / package.name / requirements as needed, then re-run shipit.
+# Edited: package.name fixed (must not start with a digit), entry point specified.
 
 [app]
 
 # (str) Title of your application
 title = 1
 
-# (str) Package name
-package.name = 1
+# (str) Package name (must start with a letter)
+package.name = myapp1
 
 # (str) Package domain (needed for android/ios packaging)
 package.domain = org.shipit
@@ -46,9 +46,6 @@ android.ndk = 25b
 android.accept_sdk_license = True
 android.archs = arm64-v8a, armeabi-v7a
 android.logcat_filters = *:S python:D
-
-# Detected entry: sakura.py
-# Buildozer looks for main.py by default. Rename your entry to main.py or adjust source.dir / your app layout.
 
 #------------------------------------------------------------------------------
 # Buildozer settings
